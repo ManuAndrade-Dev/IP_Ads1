@@ -1,1 +1,12 @@
 
+print("Vamos calcular alguns detalhes sobre sua idade, pra isso precisaremos de alguns dados.\n")
+anoNasc = int(input("Digite seu ano de nascimento: "))
+anoAtual = int(input("Digite o ano atual: "))
+idadeEmAnos = (anoAtual - anoNasc)
+print ("Com base nas informações anteriores sua idade em anos é: ",idadeEmAnos)
+idadeEmMeses = (idadeEmAnos*12)
+print ("Com base nas informações anteriores sua idade em meses é de aproximadamente: ",idadeEmMeses)
+idadeEmDias = (idadeEmAnos*365)
+print ("Com base nas informações anteriores sua idade em dias é de aproximadamente: ",idadeEmDias)
+idadeEmSemanas = (idadeEmAnos*52)
+print ("Com base nas informações anteriores sua idade em semanas é de aproximadamente: ",idadeEmSemanas)
